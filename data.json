@@ -1,32 +1,51 @@
 {
-  "issue": 64,
-  "date": "2026.12.02",
+  "issue": 65,
+  "date": "2026.12.07",
   "design": {
     "take": {
-      "title_zh": "模型發布進入「長尾化」",
-      "title_en": "The Long Tail of Model Launches",
-      "body_zh": "11 月下旬的模型清單幾乎看不到單一「大發布」，取而代之的是大量專用、小型、開放權重模型：on-device 模型、決策評分模型、多模態 embedding、語音即時對話。AI 能力正在被切成更細的零件。\n\n對設計師與 PM 而言，這代表選型問題從「用哪家大模型」轉向「哪個環節用哪個小模型」。延遲、授權條款與部署位置（雲端或裝置端）會直接影響互動設計，值得在需求階段就納入討論。",
-      "body_en": "Late November brought no single blockbuster launch. Instead, the release list is dominated by small, specialized, often open-weight models: on-device LLMs, decision-scoring models, multimodal embeddings and realtime voice.\n\nFor designers and PMs, the question shifts from \"which frontier model\" to \"which small model for which step.\" Latency, license terms and where a model runs now shape the interaction itself, so they belong in early product conversations."
+      "title_zh": "模型更替加速，成本與治理成為新變數",
+      "title_en": "Faster Model Churn, New Cost Risks",
+      "body_zh": "11 月底的訊號很一致：舊模型被排定退役、新模型直接進駐主力介面、API 價格甚至出現翻倍調漲。AI 不再是「越來越便宜、越來越好」的單向曲線，而是一個會變動的供應鏈。\n\n對設計師與 PM 來說，這代表 AI 功能的設計不只是互動與介面，還包括可替換性與成本韌性：保留評測樣本、記錄 prompt 版本、預留降級方案，才能在上游變動時穩住產品體驗。",
+      "body_en": "Late November sent a consistent signal: older models got retirement dates, new ones landed straight in flagship interfaces, and some API prices doubled. AI is no longer a one-way curve of cheaper and better; it behaves like a supply chain that can shift under you.\n\nFor designers and PMs, designing AI features now means designing for swappability and cost resilience, not just interaction. Keep eval samples, version your prompts, and plan graceful fallbacks so the product experience holds when upstream providers change the terms."
     },
     "articles": [
       {
         "priority": "P1",
-        "category_zh": "AI 新聞",
-        "category_en": "AI News",
-        "type_zh": "重大",
-        "type_en": "Breaking",
+        "category_zh": "AI 工具",
+        "category_en": "AI Tools",
+        "type_zh": "延燒中",
+        "type_en": "Ongoing",
         "lang": "EN",
-        "source": "Digital Applied",
-        "date": "11.30",
-        "tab_short_zh": "11月模型總覽",
-        "tab_short_en": "Nov Models",
-        "title_zh": "11 月 AI 模型發布追蹤：Gemini 4 Neon、Step 5 與一波開放權重小模型",
-        "title_en": "November 2026 AI Model Tracker: Gemini 4 Neon, Step 5 and a Wave of Small Open Models",
-        "summary_zh": "Digital Applied 整理 11 月 54 筆模型發布紀錄。11/18 起 Google 推出 Gemini 4 Neon 與 Genie 4 付費 API；OpenAI GPT-Live-1.1 開放 Live API；Microsoft 釋出 MIT 授權的 on-device 模型 Aion 1.0；Mistral 推出 1.2B 多模態 embedding（Clipstral）；Ai2 發表 Olmicro 小模型系列；StepFun 的 Step 5 API 支援百萬 token context。作者也提醒此清單並非完整，部分日期尚未驗證。",
-        "summary_en": "Digital Applied's tracker logs 54 provider releases in November. Highlights since Nov 18: Google's Gemini 4 Neon and Genie 4 reaching the paid Gemini API, OpenAI's GPT-Live-1.1 opening on the Live API, Microsoft's MIT-licensed on-device Aion 1.0, Mistral's 1.2B multimodal embedding model (Clipstral), Ai2's Olmicro small-model family, and StepFun's Step 5 API with a million-token context. The author notes the list is a selection and some dates remain unverified.",
-        "take_zh": "與其追單一旗艦模型，不如關注 on-device 與即時語音模型——它們決定了下一代產品的延遲與隱私體驗，是設計師最能直接感受到差異的地方。",
-        "take_en": "Skip the flagship horse race and watch on-device and realtime voice models. They set the latency and privacy baseline for the next wave of product experiences, which is where designers will feel the difference first.",
-        "url": "https://www.digitalapplied.com/blog/ai-model-releases-november-2026-tracker"
+        "source": "ToolDirectory.ai",
+        "date": "11.28",
+        "tab_short_zh": "AI 汰換漲價",
+        "tab_short_en": "AI Churn",
+        "title_zh": "11 月底 AI 工具動態：Opus 4.5 排定退役、Gemini API 漲價一倍",
+        "title_en": "Late-November AI Tooling: Opus 4.5 Retirement, Gemini Price Doubling",
+        "summary_zh": "11 月最後一週 AI 工具圈動作密集：Anthropic 於 11/23 宣布 Claude Opus 4.5 將在 2027 年 1 月 22 日退役；同日 GPT-6.2 上線 ChatGPT 的 Chat 分頁；11/25 Claude Code 以 beta 形式支援從 MCP server 載入 skills。另外 Google 自 12/1 起將 Gemini 4 Argon 與 Carbon 的 API 價格由每百萬 token $2 / $10 調漲至 $4 / $20，直接影響依賴 Gemini 的產品成本。",
+        "summary_en": "The last week of November was busy for AI tooling. On Nov 23, Anthropic set a January 22, 2027 retirement date for Claude Opus 4.5, and GPT-6.2 rolled into ChatGPT's Chat tab. On Nov 25, Claude Code added beta support for loading skills from MCP servers. And from Dec 1, Google doubled API pricing for Gemini 4 Argon and Carbon, from $2/$10 to $4/$20 per million tokens — a real cost shift for products built on Gemini.",
+        "take_zh": "模型汰換週期愈來愈短，價格也不再只往下走。若 AI 已嵌入產品流程，應把「模型可替換」當成設計需求：記錄 prompt、保留評測樣本，避免供應商調價或下架時措手不及。",
+        "take_en": "Model lifecycles are shrinking and prices no longer only fall. If AI sits inside your product workflow, treat model swappability as a design requirement: version prompts and keep eval samples so a price hike or deprecation doesn't catch you off guard.",
+        "url": "https://tooldirectory.ai/blog/ai-tools-news-november-2026"
+      },
+      {
+        "priority": "P3",
+        "category_zh": "科技巨頭",
+        "category_en": "Big Tech",
+        "type_zh": "延燒中",
+        "type_en": "Ongoing",
+        "lang": "EN",
+        "source": "ToolDirectory.ai",
+        "date": "11.28",
+        "tab_short_zh": "黃仁勳回任",
+        "tab_short_en": "Huang Returns",
+        "title_zh": "Nvidia 董事會恢復黃仁勳執行長職務，離任僅 11 天",
+        "title_en": "Nvidia Reinstates Jensen Huang as CEO 11 Days After Exit",
+        "summary_zh": "Nvidia 董事會於 11/23 宣布恢復 Jensen Huang 的總裁、執行長與董事職務，Colette Kress 續任 CFO。Huang 曾於 11/12 辭職，一度引發外界對 Nvidia 開源 AI 策略與 Hugging Face 收購案的疑慮；Nvidia 當時表示收購仍按計畫進行。CNBC 引述匿名消息指出，Trump 總統的個人保證促成了這次回任決定。",
+        "summary_en": "Nvidia's board reinstated Jensen Huang as president, CEO and board director on Nov 23, with Colette Kress staying on as CFO. Huang had resigned on Nov 12, raising questions about Nvidia's open-source AI strategy and its pending Hugging Face acquisition, which the company said remained on track. CNBC, citing unnamed sources, reported that a personal assurance from President Trump helped seal the decision.",
+        "take_zh": "AI 基礎設施龍頭的領導層震盪只持續 11 天，卻凸顯算力供應鏈與政治的高度綁定。對依賴開源模型與 Hugging Face 生態的團隊而言，這是值得持續關注的上游風險。",
+        "take_en": "The shake-up lasted just 11 days, but it shows how tightly AI's compute supply chain is now tied to politics. Teams relying on open models and the Hugging Face ecosystem should keep watching this upstream risk.",
+        "url": "https://tooldirectory.ai/blog/ai-tools-news-november-2026"
       }
     ]
   }
